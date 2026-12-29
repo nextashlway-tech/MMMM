@@ -1,0 +1,9 @@
+Package: com.zaka.ffesp
+Name: FF ESP OB56
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Free Fire ESP + Aimbot + anti-ban bypass (OB56)
+Maintainer: zaka
+Author: zaka
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 14.0)
